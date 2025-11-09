@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LoveCode - 爱代码，让编程更有趣">
+    <title>LoveCode - 爱代码编程平台</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>LoveCode</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">首页</a></li>
+                    <li><a href="#courses">课程</a></li>
+                    <li><a href="#code-share">代码分享</a></li>
+                    <li><a href="#community">社区</a></li>
+                    <li><a href="#about">关于</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-outline" id="loginBtn">登录</button>
+                    <button class="btn btn-primary" id="registerBtn">注册</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    爱上<span class="gradient-text">编程</span>
+                    <br>从这里开始
+                </h1>
+                <p class="hero-description">
+                    专业的编程学习平台，提供高质量的课程、实战项目和活跃的技术社区
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-large btn-primary">开始学习</button>
+                    <button class="btn btn-large btn-outline">探索课程</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">学员</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">课程</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="1000">0</div>
+                        <div class="stat-label">项目</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="code-rain"></div>
+        </div>
+    </section>
+
+    <!-- 特色功能 -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">为什么选择LoveCode</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>专业课程</h3>
+                    <p>由行业专家精心设计的课程体系，从入门到精通</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>在线编程</h3>
+                    <p>实时在线编程环境，边学边练，即时反馈</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>活跃社区</h3>
+                    <p>与全球开发者交流，分享经验，共同进步</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>实战项目</h3>
+                    <p>真实项目驱动学习，积累实战经验</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门课程 -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">热门课程</h2>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- 课程卡片将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 代码分享 -->
+    <section id="code-share" class="code-share">
+        <div class="container">
+            <h2 class="section-title">代码分享</h2>
+            <div class="code-share-header">
+                <button class="btn btn-primary" id="shareCodeBtn">
+                    <i class="fas fa-plus"></i> 分享代码
+                </button>
+            </div>
+            <div class="code-snippets-grid" id="codeSnippetsGrid">
+                <!-- 代码片段将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 社区 -->
+    <section id="community" class="community">
+        <div class="container">
+            <h2 class="section-title">加入我们的社区</h2>
+            <p class="section-subtitle">与全球开发者一起学习、分享、成长</p>
+            <div class="community-stats">
+                <div class="community-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>讨论区</h3>
+                    <p>参与技术讨论，解决编程难题</p>
+                    <button class="btn btn-outline">进入讨论区</button>
+                </div>
+                <div class="community-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>排行榜</h3>
+                    <p>挑战自我，展示你的编程实力</p>
+                    <button class="btn btn-outline">查看排行</button>
+                </div>
+                <div class="community-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>活动</h3>
+                    <p>参加编程竞赛和线上活动</p>
+                    <button class="btn btn-outline">浏览活动</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i> LoveCode</h3>
+                    <p>让编程学习变得简单有趣</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-bilibili"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>学习资源</h4>
+                    <ul>
+                        <li><a href="#">课程中心</a></li>
+                        <li><a href="#">文档教程</a></li>
+                        <li><a href="#">视频教程</a></li>
+                        <li><a href="#">练习题库</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>社区</h4>
+                    <ul>
+                        <li><a href="#">讨论论坛</a></li>
+                        <li><a href="#">问答中心</a></li>
+                        <li><a href="#">开源项目</a></li>
+                        <li><a href="#">开发者博客</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关于</h4>
+                    <ul>
+                        <li><a href="#">关于我们</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">用户协议</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LoveCode. All rights reserved. | 让编程成为一种享受</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 模态框 - 代码分享 -->
+    <div id="shareModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>分享你的代码</h2>
+            <form id="shareCodeForm">
+                <div class="form-group">
+                    <label for="codeTitle">标题</label>
+                    <input type="text" id="codeTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="codeLanguage">编程语言</label>
+                    <select id="codeLanguage" required>
+                        <option value="javascript">JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="cpp">C++</option>
+                        <option value="go">Go</option>
+                        <option value="rust">Rust</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="codeContent">代码内容</label>
+                    <textarea id="codeContent" rows="10" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="codeDescription">描述</label>
+                    <textarea id="codeDescription" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">提交</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
