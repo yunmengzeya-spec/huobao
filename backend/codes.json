@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript 数组去重",
+    "language": "javascript",
+    "content": "const uniqueArray = [...new Set(array)];",
+    "description": "使用Set数据结构快速去除数组中的重复元素",
+    "author_id": 0,
+    "author_name": "系统",
+    "likes": 42,
+    "views": 128,
+    "created_at": "2025-11-09T13:09:56.886205"
+  },
+  {
+    "id": 2,
+    "title": "Python 快速排序",
+    "language": "python",
+    "content": "def quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    middle = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + middle + quicksort(right)",
+    "description": "经典的快速排序算法实现",
+    "author_id": 0,
+    "author_name": "系统",
+    "likes": 35,
+    "views": 95,
+    "created_at": "2025-11-09T13:09:56.886211"
+  },
+  {
+    "id": 3,
+    "title": "Java 单例模式",
+    "language": "java",
+    "content": "public class Singleton {\n    private static Singleton instance;\n    private Singleton() {}\n    public static synchronized Singleton getInstance() {\n        if (instance == null) {\n            instance = new Singleton();\n        }\n        return instance;\n    }\n}",
+    "description": "线程安全的单例模式实现",
+    "author_id": 0,
+    "author_name": "系统",
+    "likes": 28,
+    "views": 76,
+    "created_at": "2025-11-09T13:09:56.886213"
+  }
+]
